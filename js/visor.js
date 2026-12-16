@@ -73,7 +73,7 @@
     if (baseActual) mapa.removeLayer(baseActual);
     b.addTo(mapa); baseActual = b;
   }
-  mapa.on('baselayerchange', e => document.getElementById('mapa').classList.toggle('sat', e.layer === BASES.satelite));
+  mapa.on('baselayerchange', e => { baseActual = e.layer; document.getElementById('mapa').classList.toggle('sat', e.layer === BASES.satelite); });
   mapa.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   mapa.setView(VISTAS.ciudad.centro, VISTAS.ciudad.zoom);
   ponerBase('argenmap');
@@ -394,7 +394,9 @@
     let cuerpo = galeriaHtml(P.fotos) + (P.html || '');
     if (P.tipo === 'historia') {
       cuerpo += '<ol class="tiempo">' + HITOS.map((h, k) =>
-        `<li data-k="${k}"><button type="button" data-h="${k}"><span class="anio${h.lat == null ? ' sin-mapa' : ''}">${esc(h.anio)}</span><span><b>${esc(h.titulo)}</b><span class="t">${esc(h.texto)}</span></span></button></li>`).join('') + '</ol>';
+        `<li data-k="${k}"><button type="button" data-h="${k}"><span class="anio${h.lat == null ? ' sin-mapa' : ''}">${esc(h.anio)}</span><span><b>${esc(h.titulo)}</b><span class="t">${esc(h.texto)}</span></span></button>` +
+        (h.imagen ? `<figure class="hito-img"><img src="${esc(h.imagen.src)}" alt="${esc(h.imagen.epigrafe || h.titulo)}" loading="lazy" ${datosZoom(h.imagen)} onerror="this.parentNode.remove()">${h.imagen.epigrafe || h.imagen.credito ? `<figcaption>${esc(h.imagen.epigrafe || '')}${creditoHtml(h.imagen)}</figcaption>` : ''}</figure>` : '') +
+        '</li>').join('') + '</ol>';
       cuerpo += fuentesHtml(HITOS.map(h => h.fuente));
     } else if (P.tipo === 'lugares') {
       cuerpo += listaHtml(P.capas.filter(c => c !== 'verdes').concat('verdes'), true, P.fotosListas);
@@ -485,6 +487,7 @@
       const capasCtl = {};
       Object.keys(CAPAS).forEach(k => { if (capas[k] && capas[k].getLayers().length) { capasCtl[CAPAS[k].nombre] = capas[k]; capas[k].addTo(mapa); } });
       capasCtl['Hitos históricos'] = capaHitos; capaHitos.addTo(mapa);
+      ponerBase('satelite');
       control = L.control.layers({ 'Argenmap': BASES.argenmap, 'Argenmap gris': BASES.gris, 'Satélite': BASES.satelite }, capasCtl, { position: 'topright', collapsed: esCelular() }).addTo(mapa);
       volver.addTo(mapa);
       ul.querySelectorAll('li').forEach(li => { li.className = 'hecho'; });
