@@ -3,6 +3,6 @@
 "name": "turismo_hoteleria",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
 "features": [
-{"type":"Feature","properties":{"id":37,"tipo":"Camping","nombre":"Parque Obreros Astra","calle":"RP26","interseccion":null,"altura":null,"barrio":"Astra","tel":"2974068694","correo":"centrodejubiladoschubut@hotmail.com","latitud":-45.722873,"longitud":-67.478183},"geometry":{"type":"Point","coordinates":[2618471.987146073952317,4935556.137646675109863]}}
+{"type":"Feature","properties":{"id":37,"tipo":"Camping","nombre":"Parque Obreros Astra","calle":null,"interseccion":null,"altura":null,"barrio":"Astra","tel":"2974068694","correo":"centrodejubiladoschubut@hotmail.com","latitud":-45.722873,"longitud":-67.478183},"geometry":{"type":"Point","coordinates":[2618471.987146073952317,4935556.137646675109863]}}
 ]
 }
