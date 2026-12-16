@@ -15,7 +15,7 @@ const CAPAS = {
   deportes:   { archivo: 'playones_deportivos.geojson',         nombre: 'Playones deportivos',      icono: 'pelota',    color: '#00A3A3',
                 titulo: p => 'Playón ' + (/vecinal/i.test(p.obs) ? 'de la Vecinal' : /escuela/i.test(p.obs) ? 'de la Escuela 147' : ''), sub: () => 'Playón deportivo' },
   clubes:     { archivo: 'clubes.geojson',                      nombre: 'Clubes',                   icono: p => /rugby/i.test(p.tipo) ? 'rugby' : 'pelota', color: '#0B8F6A', titulo: 'nombre' },
-  parque:     { archivo: 'turismo_hoteleria.geojson',           nombre: 'Parque y camping',         icono: 'carpa',     color: '#5B8C1A', titulo: 'nombre', sub: p => p.tipo + ' · ' + (p.calle || '') },
+  parque:     { archivo: 'turismo_hoteleria.geojson',           nombre: 'Parque y camping',         icono: 'carpa',     color: '#5B8C1A', titulo: 'nombre', sub: p => [p.tipo, p.calle].filter(Boolean).join(' · ') },
   municipal:  { archivo: 'dependencias_municipales.geojson',    nombre: 'Dependencias municipales', icono: 'escudo',    color: '#134768',
                 titulo: p => p.sector ? p.sector.charAt(0).toUpperCase() + p.sector.slice(1) : 'Dependencia municipal', sub: p => p.secretaria || '' },
   colectivos: { archivo: 'colectivos.geojson',                  nombre: 'Recorrido del colectivo' },
