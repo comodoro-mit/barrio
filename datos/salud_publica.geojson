@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "salud_publica",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":5,"tipo":"CAPS provincial","nombre":"Astra","altura":1720,"tel":2974863105,"interseccion":null,"calle":"Doctor Orestes Riccardi","barrio":"Astra","latitud":-45.72774,"longitud":-67.48551},"geometry":{"type":"Point","coordinates":[2617891.351232882589102,4935026.018313601613045]}}
+]
+}

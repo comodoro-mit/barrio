@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "ermitas",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":4,"tipo":"Ermita","nombre":"Virgen de Fátima","calle":"Ricardo Grüneisen","altura":null,"interseccion":"Simón Sawino","barrio":"Astra","ordenanza":null,"resolucion":null,"creacion":"1985-05-03","lat":-45.733674767790667,"lng":-67.490795109832604},"geometry":{"type":"Point","coordinates":[2617467.504886587616056,4934374.172518348321319]}},
+{"type":"Feature","properties":{"id":5,"tipo":"Ermita","nombre":"San Jorge","calle":"Ruta Nacional N° 3","altura":null,"interseccion":null,"barrio":"Astra","ordenanza":null,"resolucion":null,"creacion":"2012-04-23","lat":-45.737497295192611,"lng":-67.502049709250556},"geometry":{"type":"Point","coordinates":[2616583.56429665023461,4933965.782350110821426]}},
+{"type":"Feature","properties":{"id":6,"tipo":"Ermita","nombre":"San Cayetano","calle":"Ruta Nacional N° 3","altura":null,"interseccion":null,"barrio":"Astra","ordenanza":null,"resolucion":null,"creacion":"2019-09-07","lat":-45.737583256256741,"lng":-67.50198581851123},"geometry":{"type":"Point","coordinates":[2616588.357862044591457,4933956.135060891509056]}}
+]
+}

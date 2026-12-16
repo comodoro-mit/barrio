@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "entidades_religiosas",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":33,"tipo":"Capilla cristiana católica","denominacion":"Catolicismo","nombre":"Sagrado Corazón de Jesús","calle":"Simón Sawino","altura":null,"barrio":"Astra","sacerdote_diacono":null,"tel":null,"redes":null,"lat":-45.731208,"lng":-67.489966},"geometry":{"type":"Point","coordinates":[2617537.212844651192427,4934647.123943488113582]}}
+]
+}

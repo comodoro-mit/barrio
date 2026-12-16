@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "establecimientos_educativos",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":26,"cue":260021400,"cod_jurisdiccion":"147","nombre":"Leonardo Agustín Muñóz","nivel":"Inicial","gestion":"Estatal","modalidad":"Urbano","dependencia":"Común","categoria":"Provincial","cod_area":297,"tel":"4863067","correo":"b.astra_esc147@yahoo.com.ar/noritaorrego54@gmail.com","calle":"Feliciano Balbuena","altura":137,"cod_postal":"U9000","barrio":"Astra","lat":-45.728272935180804,"lng":-67.484099187340703},"geometry":{"type":"Point","coordinates":[2618000.048884250223637,4934964.70520737208426]}},
+{"type":"Feature","properties":{"id":27,"cue":260021400,"cod_jurisdiccion":"147","nombre":"Leonardo Agustín Muñóz","nivel":"Primario","gestion":"Estatal","modalidad":"Urbano","dependencia":"Común","categoria":"Provincial","cod_area":297,"tel":"4863067","correo":"b.astra_esc147@yahoo.com.ar/noritaorrego54@gmail.com","calle":"Feliciano Balbuena","altura":137,"cod_postal":"U9000","barrio":"Astra","lat":-45.727966998373518,"lng":-67.483988140980813},"geometry":{"type":"Point","coordinates":[2618009.337213425431401,4934998.544775301590562]}}
+]
+}

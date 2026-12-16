@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "playones_deportivos",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":8,"tipo":"Hormigón","calle":"Doctor Ricardo Grüneisen","barrio":"Astra","obs":"Asociacion Vecinal","latitud":-45.734244,"longitud":-67.491368},"geometry":{"type":"Point","coordinates":[2617421.721649552695453,4934311.746217301115394]}},
+{"type":"Feature","properties":{"id":9,"tipo":"Hormigón","calle":"Fermin Cumilaf","barrio":"Astra","obs":"Escuela Nº 147","latitud":-45.728639,"longitud":-67.48401},"geometry":{"type":"Point","coordinates":[2618006.220300891902298,4934923.887349328026175]}}
+]
+}

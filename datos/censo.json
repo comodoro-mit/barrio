@@ -1,0 +1,18 @@
+{
+  "_nota": "Barrio: Población y viviendas por barrio, Censo 2022 (datos.comodoro.gov.ar). Radio 260210701: IDE Comodoro, cr-cen-radios-*. Ciudad (edad): suma de radios de la IDE (214.724 hab.); ciudad (espacio verde): cr-equ-barrios-espacios-verdes.",
+  "poblacion": 328,
+  "viviendas": 119,
+  "hogares": 120,
+  "mujeres": 173,
+  "varones": 156,
+  "nacidos_chubut": 239,
+  "nacidos_otra_provincia": 78,
+  "nacidos_otro_pais": 12,
+  "verde_m2_hab": 41.34,
+  "verde_m2_hab_ciudad": 5.21,
+  "espacios_verdes": 5,
+  "edad": {
+    "astra":  { "0 a 14": 71,    "15 a 64": 219,    "65 y más": 39 },
+    "ciudad": { "0 a 14": 48971, "15 a 64": 145523, "65 y más": 20230 }
+  }
+}

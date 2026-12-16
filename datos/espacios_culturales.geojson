@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "espacios_culturales",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":8,"tipo":"Biblioteca popular","nombre":" Astra","calle":"Sawino Simón","altura":1120,"interseccion":null,"barrio":"Astra","tel":"2974865057","correo":"hola@labibliotecadeastra.com","latitud":-45.729906,"longitud":-67.491146},"geometry":{"type":"Point","coordinates":[2617448.094799831043929,4934793.567980122752488]}},
+{"type":"Feature","properties":{"id":26,"tipo":"Sala de teatros","nombre":"Cine teatro de Astra","calle":"Casares","altura":1350,"interseccion":null,"barrio":"Astra","tel":"2974771087","correo":null,"latitud":-45.731365851135003,"longitud":-67.489691802045996},"geometry":{"type":"Point","coordinates":[2617558.224320448469371,4934629.176644564606249]}},
+{"type":"Feature","properties":{"id":37,"tipo":"Museo","nombre":"Museo Paleontológico","calle":"Ruta Nacional Nº 3","altura":null,"interseccion":null,"barrio":"Astra","tel":null,"correo":null,"latitud":-45.738409,"longitud":-67.502244},"geometry":{"type":"Point","coordinates":[2616566.545557701494545,4933864.733835766091943]}}
+]
+}

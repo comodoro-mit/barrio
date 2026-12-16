@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "dependencias_municipales",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":60,"calle":"Ruta Nacional N° 3","altura":null,"km":1813.31,"partida":"sin mensura","manzana":null,"parcela":null,"barrio":"Chacras","propietario":"MUNICIPAL","sector":"Modulo de control zona norte","secretaria":"Control Urbano y Operativo","subsecretaria":null,"contacto":"2974548671 - 2974064211","latitud":-45.724566878891999,"longitud":-67.527997979304004},"geometry":{"type":"Point","coordinates":[2614590.502996285911649,4935440.428184818476439]}}
+]
+}

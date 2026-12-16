@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "asociacion_vecinal",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::5344" } },
+"features": [
+{"type":"Feature","properties":{"id":7,"tipo":"Asociación vecinal","posee_comision":"Sí","nombre":"Astra","calle":"Dr. Ricardo Gruneisen ","altura":66,"interseccion":null,"barrio":"Astra","tel":"297 427 7167","correo":null,"responsable":"GOMEZ Cesar","latitud":-45.73437091788891,"longitud":-67.490758027071905},"geometry":{"type":"Point","coordinates":[2617468.931313981302083,4934296.744330141693354]}}
+]
+}

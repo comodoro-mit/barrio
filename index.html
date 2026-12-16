@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astra: aniversario 114 años</title>
+  <meta name="description" content="Recorrido interactivo por el barrio Astra de Comodoro Rivadavia en su 114° aniversario: historia, lugares, cómo llegar, senderos y datos del Censo 2022.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/visor.css">
+</head>
+<body>
+  <div class="visor" id="visor">
+    <header class="cab">
+      <div class="cab-fila">
+        <h1><b>Astra:</b> un recorrido por el barrio en su aniversario de <span class="anios">114 años</span></h1>
+        <ol class="recorrido" aria-label="Paradas del recorrido"></ol>
+        <span class="separador" aria-hidden="true"></span>
+        <span class="logo" role="img" aria-label="Municipalidad de Comodoro Rivadavia"></span>
+      </div>
+    </header>
+
+    <div class="cuerpo">
+      <div id="mapa" role="region" aria-label="Mapa del barrio Astra"></div>
+      <section class="panel" aria-live="polite">
+        <div class="heroe">
+          <span class="burbuja b1"></span><span class="burbuja b2"></span><span class="burbuja b3"></span>
+          <span class="numero" aria-hidden="true"></span>
+          <div class="num"></div>
+          <h2></h2>
+          <p class="bajada"></p>
+        </div>
+        <div class="panel-txt"></div>
+        <div class="panel-pie">
+          <button type="button" class="btn ant">← Anterior</button>
+          <button type="button" class="btn prim sig">Siguiente</button>
+        </div>
+      </section>
+    </div>
+    <div class="creditos-pie" id="creditos"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/proj4@2.11.0/dist/proj4.js"></script>
+  <script src="js/contenido.js"></script>
+  <script>document.getElementById('creditos').textContent = CREDITOS;</script>
+  <script src="js/visor.js"></script>
+</body>
+</html>
